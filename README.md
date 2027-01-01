@@ -114,7 +114,7 @@ Supported Utility Classes are:
 | `if-avif`        | `f=avif`           | Request AVIF output.                                  |
 | `if-jpeg`        | `f=jpeg`           | Request JPEG output.                                  |
 | `if-png`         | `f=png`            | Request PNG output.                                   |
-| `if-auto`        | omit `f`           | Select the format from the browser's `Accept` header. |
+| `if-auto`        | omit `f`           | Use the default format: WebP, or SVG for SVG images.  |
 
 Repeated options use the last class in source order. If any Utility Class is present without a width class, the DSL supplies `w=0`. The `src` value should already be the URL that correctly displays the image, for example `{{ asset($path) }}` or `{{ Storage::url($path) }}`; the DSL transforms that resolved source URL without guessing its origin.
 
